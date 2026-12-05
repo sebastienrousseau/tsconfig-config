@@ -58,7 +58,7 @@
     "typescript": ">=5.0.0"
   },
   "devDependencies": {
-    "@sebastienrousseau/config-kit": "^0.0.9",
+    "@sebastienrousseau/config-kit": "^0.0.10",
     "typescript": "^7.0.2"
   },
   "engines": {
