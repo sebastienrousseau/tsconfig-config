@@ -1,6 +1,6 @@
 {
   "name": "@sebastienrousseau/tsconfig-config",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "description": "Shared TypeScript compiler configuration rules adhering to modern 2026 standards",
   "author": "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>",
   "license": "Apache-2.0 OR MIT",
@@ -58,7 +58,7 @@
     "typescript": ">=5.0.0"
   },
   "devDependencies": {
-    "@sebastienrousseau/config-kit": "^0.0.9",
+    "@sebastienrousseau/config-kit": "^0.0.10",
     "typescript": "^7.0.2"
   },
   "engines": {
